@@ -27,3 +27,29 @@ Daftar rujukan umum: [[References & Research Sources]].
 ```
 
 Sesuaikan referensi dengan isi rangkuman. Jangan menyalin contoh ke topik yang tidak berkaitan.
+
+
+## Curriculum Structure
+
+Follow the user-defined FigJam roadmap.
+
+Hierarchy:
+1. Domain
+2. Topic
+3. Chapter
+4. Subchapter
+5. Learning Material
+
+Rules:
+- Preserve the original curriculum hierarchy.
+- Preserve topic names, numbering, and sequence.
+- Each topic and chapter uses a separate folder.
+- Each subchapter uses one Markdown file.
+- Each learning material uses an H2 heading.
+- Preserve chapter learning objectives.
+- Cover every listed learning material.
+- Never silently skip, merge, or reorder materials.
+- Do not modify the curriculum without approval.
+- Process only the requested scope.
+- Reuse verified references when applicable.
+- Maintain consistent terminology across chapters.
